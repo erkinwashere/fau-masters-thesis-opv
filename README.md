@@ -40,3 +40,9 @@ The notebook performs the following:
 - Internal data interface: `AMANDAdata` (HIERN database connector)
 
 ## Repository Structure
+> Note: Raw data files (CHAMBER1.csv, CHAMBER2.csv, df_iv.csv, df_abs.csv, PIDS.txt) are not included in this repository due to institutional data policies. The notebook documents the full analysis workflow.
+
+## Contact
+
+Erkin Köseoglu  
+erkin.koeseoglu@gmail.com
